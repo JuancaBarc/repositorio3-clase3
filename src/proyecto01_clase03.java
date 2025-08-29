@@ -22,10 +22,11 @@ public class proyecto01_clase03 {
         //proceso de datos
         suma = num1 + num2;
         promedio = suma / 2;
-
+        
         //salida de datos
         System.out.println("La suma es: " + suma);
         System.out.println("El promedio es: " + promedio);
+        System.out.println("resultado");
     }
 }
 
